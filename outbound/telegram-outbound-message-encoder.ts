@@ -27,7 +27,6 @@ export type TelegramSourceScopedEncodeOptions = ActionOptions & {
 };
 
 const TELEGRAM_TEXT_LIMIT = 4096;
-const TELEGRAM_CAPTION_LIMIT = 1024;
 const TELEGRAM_CALLBACK_DATA_LIMIT_BYTES = 64;
 const TELEGRAM_BUTTON_TEXT_LIMIT = 64;
 const TELEGRAM_BUTTONS_PER_ROW = 2;
@@ -399,4 +398,3 @@ export function createTelegramOutboundMessageEncoder(
 }
 
 export default TelegramOutboundMessageEncoder;
-

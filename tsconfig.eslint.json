@@ -1,0 +1,11 @@
+{
+  "extends": "./tsconfig.json",
+  "include": [
+    "*.ts",
+    "__tests__/**/*.ts",
+    "inbound/**/*.ts",
+    "outbound/**/*.ts",
+    "services/**/*.ts"
+  ],
+  "exclude": ["dist", "coverage", "node_modules"]
+}
