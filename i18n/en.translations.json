@@ -1,0 +1,22 @@
+{
+  "Telegram Channel": "Telegram Channel",
+  "Bot token credential": "Bot token credential",
+  "Credential containing the Telegram bot token created with BotFather.": "Credential containing the Telegram bot token created with BotFather.",
+  "Webhook secret token credential": "Webhook secret token credential",
+  "Credential containing the secret token Telegram sends in X-Telegram-Bot-Api-Secret-Token.": "Credential containing the secret token Telegram sends in X-Telegram-Bot-Api-Secret-Token.",
+  "Allowed chat IDs": "Allowed chat IDs",
+  "Optional comma-separated Telegram chat IDs. When set, updates from other chats are ignored.": "Optional comma-separated Telegram chat IDs. When set, updates from other chats are ignored.",
+  "Enable private chats": "Enable private chats",
+  "Allow one-to-one Telegram conversations with the bot.": "Allow one-to-one Telegram conversations with the bot.",
+  "Enable group mentions": "Enable group mentions",
+  "Allow group and supergroup messages that target the bot with a command or mention.": "Allow group and supergroup messages that target the bot with a command or mention.",
+  "Auto set webhook": "Auto set webhook",
+  "Automatically configure the Telegram webhook from the Hexabot API public URL when the source is active.": "Automatically configure the Telegram webhook from the Hexabot API public URL when the source is active.",
+  "Drop pending updates": "Drop pending updates",
+  "Ask Telegram to discard pending updates when auto-setting the webhook.": "Ask Telegram to discard pending updates when auto-setting the webhook.",
+  "Thread inactivity (hours)": "Thread inactivity (hours)",
+  "Automatically start a new thread when the last message is older than this threshold.": "Automatically start a new thread when the last message is older than this threshold.",
+  "Options": "Options",
+  "View More": "View More"
+}
+

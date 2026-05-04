@@ -1,0 +1,22 @@
+{
+  "Telegram Channel": "Canal Telegram",
+  "Bot token credential": "Identifiant du jeton du bot",
+  "Credential containing the Telegram bot token created with BotFather.": "Identifiant contenant le jeton du bot Telegram cree avec BotFather.",
+  "Webhook secret token credential": "Identifiant du jeton secret du webhook",
+  "Credential containing the secret token Telegram sends in X-Telegram-Bot-Api-Secret-Token.": "Identifiant contenant le jeton secret envoye par Telegram dans X-Telegram-Bot-Api-Secret-Token.",
+  "Allowed chat IDs": "IDs de discussions autorisees",
+  "Optional comma-separated Telegram chat IDs. When set, updates from other chats are ignored.": "Liste optionnelle d'IDs de discussions Telegram separes par des virgules. Les autres discussions sont ignorees.",
+  "Enable private chats": "Activer les discussions privees",
+  "Allow one-to-one Telegram conversations with the bot.": "Autorise les conversations Telegram individuelles avec le bot.",
+  "Enable group mentions": "Activer les mentions en groupe",
+  "Allow group and supergroup messages that target the bot with a command or mention.": "Autorise les messages de groupe et supergroupe qui ciblent le bot avec une commande ou une mention.",
+  "Auto set webhook": "Configurer automatiquement le webhook",
+  "Automatically configure the Telegram webhook from the Hexabot API public URL when the source is active.": "Configure automatiquement le webhook Telegram avec l'URL publique de l'API Hexabot lorsque la source est active.",
+  "Drop pending updates": "Supprimer les mises a jour en attente",
+  "Ask Telegram to discard pending updates when auto-setting the webhook.": "Demande a Telegram d'ignorer les mises a jour en attente lors de la configuration automatique du webhook.",
+  "Thread inactivity (hours)": "Inactivite du fil (heures)",
+  "Automatically start a new thread when the last message is older than this threshold.": "Demarre automatiquement un nouveau fil lorsque le dernier message depasse ce seuil.",
+  "Options": "Options",
+  "View More": "Voir plus"
+}
+
